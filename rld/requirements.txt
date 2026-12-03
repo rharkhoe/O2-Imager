@@ -1,0 +1,11 @@
+matplotlib==3.10.8
+numpy==2.4.1
+opencv_python==4.10.0.84
+pyserial==3.5
+PySide6
+PySide6_Addons
+PySide6_Essentials
+roifile
+scipy
+tifffile
+usb_monitor==1.23
