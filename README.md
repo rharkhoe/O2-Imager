@@ -132,11 +132,7 @@ To try the software without a camera or Arduino, start it with `python main.py -
 
 If you use this software in your publication, please cite the O2 Imager publication (to be added) and the publication on which the imaging system is based:
 
-Schwendt, G.; Kühl, M. Time-Domain Luminescence Lifetime Imaging with Oxygen Sensor Particles in the Presence of Actinic Light. *Analyst* **2026**, [VOLUME, PAGES, DOI].
-
-The imaging method is described in:
-
-Rousseau, G.; Pons, M.; Adelerhof, H.; Pellerin, N.; Giesbergen, M.; Carde, B.; Wolff, M.; Blanckaert, K.; Borisov, S. M.; Fond, B. Low-Cost CMOS-Based Luminescence Lifetime Imaging with Oxygen, Temperature and pH Sensors. *Sens. Actuators, B* **2026**, [VOLUME, PAGES, DOI].
+Schwendt, G.; Kühl, M. Time-Domain Luminescence Lifetime Imaging with Oxygen Sensor Particles in the Presence of Actinic Light. Analyst 2026. https://doi.org/10.1039/D6AN00122J.
 
 ## Third-party software
 
