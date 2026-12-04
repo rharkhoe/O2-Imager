@@ -156,7 +156,3 @@ The Arduino firmware uses the `digitalWriteFast` and `DFRobot_MCP4725` libraries
 ## Use of AI assistance
 
 Large parts of the O2 Imager graphical user interface (calibration, timelapse imaging and timelapse analysis tabs, and the simulation mode) were developed with the assistance of [Claude](https://www.anthropic.com/claude) (Anthropic), which wrote and revised code under the direction of the authors. The authors designed the functionality, tested the software, and are responsible for the code and its use.
-
-## Contact
-
-[Name, institution, e-mail]
